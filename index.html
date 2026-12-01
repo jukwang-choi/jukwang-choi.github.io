@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="컴퓨터공학과 최주광의 웹 프로그래밍 포트폴리오. 대기오염 조회, 서울시 문화행사 알리미, 공공도서관 검색 프로젝트를 소개합니다.">
+    <meta name="theme-color" content="#12304a">
+    <title>최주광 | 웹 프로그래밍 포트폴리오</title>
+    <link rel="stylesheet" href="./template.css">
+    <link rel="stylesheet" href="./portfolio.css">
+</head>
+<body>
+    <a class="skip" href="#about">본문으로 건너뛰기</a>
+    <header class="site-header">
+        <nav aria-label="주 메뉴">
+            <a class="brand" href="#lead">최주광</a>
+            <ul id="menu">
+                <li><a href="#about">소개</a></li>
+                <li><a href="#projects">프로젝트</a></li>
+                <li><a href="#skills">사용 기술</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="lead" aria-labelledby="name">
+            <div id="lead-overlay" aria-hidden="true"></div>
+            <div id="lead-content">
+                <p class="lead-label">웹 프로그래밍 포트폴리오</p>
+                <h1 id="name">최주광</h1>
+                <p class="lead-academic">컴퓨터공학과 · 2023810106</p>
+                <a href="#projects" class="btn-rounded-white">프로젝트 보기</a>
+            </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-heading">
+            <div class="wrap about-layout">
+                <h2 class="heading" id="about-heading">소개</h2>
+                <p>웹 프로그래밍 수업에서 공공데이터를 조회하는 세 가지 웹앱을 만들었습니다. 같은 데이터를 지도, 카드, 표로 다르게 보여주면서 사용자가 원하는 정보를 빠르게 찾을 수 있도록 화면을 구성했습니다.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="section background-alt" aria-labelledby="projects-heading">
+            <div class="wrap">
+                <h2 class="heading" id="projects-heading">프로젝트</h2>
+
+                <article class="project">
+                    <div class="project-image">
+                        <img src="./air-quality.webp" alt="카카오 지도와 대기오염 측정값을 표시한 대기오염 조회 화면" width="900" height="320" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>실시간 대기오염 정보 조회</h3>
+                        <p>시·도를 선택하면 에어코리아의 측정소 정보와 미세먼지·오존 등 대기 상태를 확인할 수 있습니다. 지도에서 측정소 위치를 보고, 표에서 측정 시각별 오존 값을 비교할 수 있도록 구성했습니다.</p>
+                        <ul class="project-tags" aria-label="사용 기술">
+                            <li>에어코리아 API</li><li>카카오맵</li><li>Netlify Functions</li>
+                        </ul>
+                        <a class="project-link" href="https://ubiquitous-speculoos-5b129f.netlify.app/">대기오염 조회 실행</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image event-image">
+                        <img src="./event-notifier.png" alt="서울시 문화행사 알리미의 달력 앱 아이콘" width="192" height="192" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>서울시 문화행사 알리미 PWA</h3>
+                        <p>클래식·연극 등 공연 분야를 선택하면 서울시 행사 정보에서 포스터, 기간, 공연장을 확인할 수 있습니다. 홈 화면에 설치할 수 있고, 온라인으로 검색한 뒤에는 저장된 결과를 오프라인에서도 다시 볼 수 있습니다.</p>
+                        <ul class="project-tags" aria-label="사용 기술">
+                            <li>서울시 공공데이터</li><li>서비스 워커</li><li>Cache Storage</li>
+                        </ul>
+                        <a class="project-link" href="https://zippy-toffee-ad30ea.netlify.app/">문화행사 알리미 실행</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-image">
+                        <img src="./library-map.webp" alt="강남구 공공도서관의 지도 마커와 상세 검색 결과 화면" width="900" height="381" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>서울시 공공도서관 검색 매시업</h3>
+                        <p>자치구별 공공도서관을 찾고 카카오 지도에서 위치를 확인하는 서비스입니다. 도서관 주소와 운영시간을 지도 옆에 배치해 위치와 방문 정보를 한 화면에서 확인할 수 있게 했습니다.</p>
+                        <ul class="project-tags" aria-label="사용 기술">
+                            <li>서울시 공공데이터</li><li>카카오맵</li><li>Netlify Functions</li>
+                        </ul>
+                        <a class="project-link" href="https://soft-axolotl-b692de.netlify.app/">도서관 검색 실행</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-heading">
+            <div class="wrap">
+                <h2 class="heading" id="skills-heading">사용 기술</h2>
+                <ul class="skills-list">
+                    <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>REST API</li>
+                    <li>카카오맵 JavaScript SDK</li><li>Netlify Functions</li><li>PWA</li><li>GitHub Pages</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-layout">
+            <span>최주광 · 웹 프로그래밍</span>
+            <a href="https://github.com/jukwang-choi">GitHub</a>
+            <a href="https://github.com/RyanFitzgerald/devportfolio">DevPortfolio 템플릿</a>
+        </div>
+    </footer>
+</body>
+</html>
